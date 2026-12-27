@@ -1,0 +1,67 @@
+MR. GREEN GENES - what I guessed, and what still differs from the photos
+
+This list is about the main version, with the rounder left side. "Left" and "right" are as you see him from the front.
+
+HOW CLOSE HE IS
+From image 8's angle, the model covers 97 % of the outline in the photo. The main difference is the left side, which is rounder on purpose (see below). In the version with the squarer left side it is 98 %, and the typical difference along the edge is under half a millimetre.
+
+WHERE THE BASE MODEL CAME FROM
+The STL files on your E: drive could not be reached from the cloud. I used the 118 parts of your "3D Builds" project instead. I could not check that they are identical to the STL files in your folder.
+
+
+GUESSED, BECAUSE NO PHOTO SHOWS IT
+
+Shape
+- The left side towards the back, and the underside. The beans there are mine; they follow the pattern of the photographed ones.
+- The bean-covered back: there is no photo of it. It comes from your base model, but I made about a dozen beans new where it meets the front, and added 32 slim beans in the gaps so that less of the melon shows.
+- Everything under the hat: the inside of the hat, the melon, and the beans you asked me to add on top of his head.
+- The parts of beans hidden behind eyes, lips, teeth and hat, and the filler beans deeper down.
+- The backs of the corn and the olives, and the edges of the purple leaf behind the teeth.
+- How thick the walls of the torn bean ends are.
+
+Colours and surfaces
+- The fine veins of the cabbage follow the way real leaves grow. They are not copied vein by vein.
+- The melon stripes. They only show in the narrow gaps between the beans.
+- The colours of the hidden beans, the beans on top, the back and the inside of the hat.
+
+Movement
+- All of it: how far each part moves, the timing and acting of all fourteen actions, how heavy and floppy the hat is.
+- Which new actions you would like. I chose Hop in, Laugh, Sneeze, Chomp, Eye roll, Doze off and Dance. Any of them can be changed or swapped.
+- He has no eyelids, so when he dozes off his eyes stay open and only sink.
+- I added one control you did not ask for, "lip_right", because the snarl needed it.
+
+
+DIFFERENT ON PURPOSE
+- His left side is rounded off to match the right side, as you asked. On the real sculpture it is squarer, with a shoulder under the hat brim and a corner at the lower left. Most of that side moved by 2 to 4 mm, at most by 7 mm, and the front left part of the brim sinks along with it. On the left, the outline now lies up to 4 mm inside the one in the photo.
+- The eyes are a stronger red and the eyebrows a dark olive, following your original still life. In the unedited photos the red is darker, and the eyebrows are as green as the other beans. I kept the red deeper and less vivid than in the still life, with a darker edge as on the real pimento, so that the eyes stand out without glowing. The thin curl on the right eyebrow stays greener, as in your picture. Both edits can be turned back at any time (see the READ ME). They stay within the saturation the model already had.
+- The eyebrows are two whole beans that move on their own, as you asked. In the photos their lower ends are torn and touch.
+- The two beans above the teeth now end in whole, rounded tips on the right, as you asked. In the photos those ends are snipped open.
+- Three short beans on the chin now end in whole tips at the top as well. In the photos those ends are snipped open too.
+- The bald spot on his left side is covered with beans. In image 8 a bit of bare melon and plastic film shows at the left edge there.
+- The beans on top of his head. You only see them when the hat lifts.
+- Left out: strands and blobs of hot glue, the plastic film, a see-through blob beside the right eye, a dried scrap left of the third upper tooth, and the bowl he sits in.
+- One bean to the right of the mouth has a split end, as in the photos. The glue in the split is left out, so from the side you can see a narrow dark slit there.
+- The hat sits as in image 8. In images 15 and 16 it had already sagged by 4 to 7 mm.
+
+
+STILL NOT AN EXACT MATCH
+Look
+- The beans are a little smoother and more even than the real ones, and the corn kernels a little neater.
+- The shine on the olives is slightly softer, and the photos have more contrast.
+- The left eyebrow shows a few faint parallel lines that the real bean does not have.
+
+Shape (small things)
+- A few bean ends on the cheeks and chin are 1 to 3 mm longer, shorter or blunter than in the photos.
+- A small bite mark on one chin bean, some brown shreds on the right cheek and the brown tip of the bean beside the right eyebrow are missing.
+- Some torn tips of the hat brim are 2 to 3 mm off.
+- The hat crown is 3 to 4 mm slimmer at the back than in the back photo.
+- With the hat off, a few tiny bare patches show between the top beans and the forehead beans.
+
+The light .glb files
+- Light cannot pass through the vegetables in this format, so beans and corn look a little harder than in Blender. Fine relief is in the textures, not in the shape.
+
+The videos
+- They use a medium-detail copy of the model with the same colours; the difference is hard to see. There is no motion blur.
+- In Sneeze, the hat flies out of the picture for a moment, and Hop in begins with an empty picture. Both are meant to be like that.
+
+There is also a version with the squarer left side of the real sculpture, in its own folder. All other points in this list apply to it too.

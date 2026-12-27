@@ -1,0 +1,71 @@
+MR. GREEN GENES - how to use this file
+
+SHAPE: this is the main version. His left side (as you see him from the front) is rounded off to match the right side, and the hat brim follows it there. The version with the squarer left side, as on the real sculpture, is in its own folder. Everything else is the same in both.
+
+WHAT YOU NEED
+Blender 5.3 or newer (free, blender.org). To render on a GTX 1070, the NVIDIA driver must be version 580 or newer. Switch the card on once under Edit > Preferences > System > Cycles Render Devices (OptiX or CUDA).
+
+OPENING
+The file opens on the tab "Animation": on the left the clean picture from the camera, on the right the view with the controls, at the bottom the list of actions. He is in the rest pose, which matches the photos.
+You can look at him from all sides: hold the middle mouse button and move the mouse. From behind, the studio backdrop is see-through.
+To see the materials, set a view to "Rendered" (the last of the four round buttons at its top right), or press F12 for a finished picture. The picture size is set to 50 % so that this goes faster; set it to 100 % in the Output tab for the full size (1288 x 1703).
+There are two cameras in the collection "Studio": the same angle as photo 8 (used now) and the front view of the videos, which leaves more room for movement. In Object Mode, select one and press Ctrl Numpad 0 to look through it.
+
+PLAY AN ACTION
+There are fourteen. The number is the last frame. "Loop" means that it repeats without a jump.
+   Chomp                 106   lunges at you, bites, shakes his catch, chews and swallows
+   Dance (loop)           95   two bars at 120 beats per minute
+   Doze off              156   nods off, snores, wakes with a start
+   Eye roll               90   both olives go all the way round, then a sigh
+   Hat tip                90   lifts the hat and puts it back
+   Hop in                100   hops in from the left and lands
+   Idle (loop)            95   breathes and looks around a little
+   Laugh                 100   laughs until he is out of breath
+   Shout                  66
+   Snarl                  66
+   Sneeze                134   sneezes his hat off; it lands crooked and he straightens it
+   Surprised              66
+   Suspicious side-eye    96
+   Talking (loop)         71
+1. At the bottom, click the small button to the left of "New" and pick an action.
+2. Set "End" (bottom right) to the number in the list and press Space.
+Back to the rest pose: pick "Hat tip", go to frame 0, then click the X next to its name.
+
+JOIN ACTIONS INTO A SCENE
+Every action begins and ends in the rest pose, so they follow one another without a jump. (Exceptions: Hop in begins outside the picture, and the three loops only join onto themselves.)
+1. Pick the first action as above, then choose Action > Push Down Action in the menu of the bottom area.
+2. Click the first button at the left edge of that area and choose "Nonlinear Animation". The action is now a bar.
+3. Go to the last frame of the bar, choose Add > Action and pick the next one. It is placed right behind the first. Go on like this for more.
+4. Set "End" to the last frame of the last bar and press Space.
+The video "A little scene" shows what this can look like. It is Hop in, Suspicious side-eye, Sneeze, Laugh and Hat tip, one after the other, with a short rest in between.
+
+TWO COLOUR EDITS YOU CAN TURN BACK
+Following your original still life, the eyes are a stronger red and the eyebrows a dark olive. The red is deeper and less glaring than in the still life, so that it still looks like real pimento. On the real sculpture (and in the unedited photos) the red is darker and the eyebrows are as green as the other beans.
+1. In the view on the right, click the control "head": the wide yellow ring around him at the height of his mouth.
+2. Press N to open the side panel, go to the tab "Item" and click the small arrow beside "Properties".
+3. Drag a slider, or type a number:
+  red_eyes        1 = stronger red, 0 = original red
+  dark_eyebrows   1 = dark olive, 0 = original green
+Values in between mix the two; save the file to keep your setting. Nothing is painted over, so you can go back and forth as often as you like. You see the change in the "Rendered" view and in finished pictures; the plain working view always shows the edited colours.
+
+THE CONTROLS
+They are the yellow lines in the view on the right. Click one, then press G to move it or R to turn it. (This works in Pose Mode. Ctrl Tab switches between Pose Mode and Object Mode; the rig must be selected.)
+"Left" and "right" are as you see him from the front.
+  root         moves and turns everything
+  head         turn, tilt and move the whole head. Its settings "red_eyes" and "dark_eyebrows" are the two colour edits (see above)
+  squash       move it up or down: stretch or squash. Move it sideways: he leans
+  jaw          move it down: the lower teeth drop and the purple leaf behind them shows. Move it up: the teeth close
+  eye_target   move it: both eyes follow. Its setting "follow_head" makes it travel with the head, "pop" pushes the eyes out
+  eye_target_left / eye_target_right   aim one eye on its own
+  brow_left / brow_right   each eyebrow on its own: slide it up and down, or turn it to change its angle
+  lip_right    curls the loose end of the upper lip for a sneer
+  hat          lift, tilt, turn; it can come right off. Its setting "show_hat" (0 or 1) hides or shows the hat
+  blue circles   hat brim and eyebrow tips: these carry the follow-through. You can pose them by hand too
+The settings of a control are in the side panel (press N), tab "Item", under "Properties" (click the small arrow to open it).
+
+IF THE VIEW IS SLOW
+In the Outliner (top right), open "Mr Green Genes": tick "Light model (fast posing)" and untick "Head", "Hat" and "Finished back". Switch everything back before you render.
+
+CHANGE COLOURS OR TEXTURES LATER
+Switch to Object Mode (Ctrl Tab), click a part and open the Material tab. Nothing in the rig or the animations depends on the materials, so you can change them at any time. The base colours are painted per point in the colour attribute "col"; the fine patterns are made by the material itself. No photo is used on the model.
+The light .glb files have their own finished pictures (textures): one file has the two colour edits, the other one ("original colours") does not. They do not change by themselves when you change a material here; the Python scripts that make them are in the backup zip, in the folder "scripts".
