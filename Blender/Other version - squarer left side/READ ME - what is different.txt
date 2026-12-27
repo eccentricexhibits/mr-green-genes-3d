@@ -1,0 +1,18 @@
+MR. GREEN GENES - the version with the squarer left side
+
+"Left" and "right" are as you see him from the front.
+
+WHAT IS DIFFERENT
+This version has the shape of the real sculpture: his left side is squarer than the right one. It has a shoulder under the hat brim and a corner at the lower left, and it is nearly straight in between. In the main version, that whole side is gently bent so that its curve mirrors the right side.
+- Seen from image 8's angle, this version covers 98 % of the outline in the photo (main version: 97 %). The typical difference along the edge is under half a millimetre.
+- At one place on the left edge, the beans that cover the bald spot stand up to 3.6 mm outside the outline of the photo.
+- Everything else is the same as in the main version: the face, the right side, the colours with both edits, the controls and the fourteen actions. The READ ME and the list of guesses in the main folder apply here too.
+
+FILES
+  Mr Green Genes (squarer left side).blend                                full quality, works like the main file
+  Mr Green Genes (squarer left side, light).glb                           light version with all fourteen actions
+  Mr Green Genes (squarer left side, light, original colours).glb         the same without the two colour edits
+  Still, same angle as image 8 (squarer left side).png
+  Videos                                                                  the fourteen actions, all in a row, a little scene made from five of them, and the turntable
+  Turntable, both versions side by side.mp4
+  Comparison from the front.jpg
