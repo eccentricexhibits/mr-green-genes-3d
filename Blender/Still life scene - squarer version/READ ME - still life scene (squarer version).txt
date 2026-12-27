@@ -1,0 +1,57 @@
+MR. GREEN GENES - the still life scene, squarer version
+
+Your original still life, rebuilt as a real 3D scene: the fridge, the snowman, the crushed lollipop, the biscuit bear, the orange figure and Mr. Green Genes himself. Nothing is a photo; everything is modelled and can be looked at from other sides.
+
+In this version he has the squarer left side of the real sculpture. ("Left" and "right" are as you see him in the picture.) The first version, with the rounder left side, is unchanged in the folder "Still life scene".
+
+IN THIS FOLDER
+  Still life scene (squarer version).mp4                        the film: 14 seconds, 24 pictures per second, no sound
+  Still life - original and 3D scene (squarer version).png      your picture beside the scene
+  Still life - 3D scene (squarer version).png                   the scene on its own, three times the size of the original picture
+  Still life scene (squarer version).blend                      the Blender file
+  Scripts of the scene (squarer version, backup).zip            my working files, in case we go on with this later. You do not need to open it
+
+WHAT IS DIFFERENT FROM THE FIRST VERSION
+- His left side has its corner beside the eye again, and the hat brim follows it. The beans to the left of the eye can be seen as in your picture: level with the middle of the eye it shows 12.7 mm of beans, this version 12.4 mm, the first version only about 4 mm.
+- The wave of the speech bubble is paler where it crosses his beans, as in your picture. In the first version it is too solid there, a little in the film and more in the large still. That was my mistake.
+- Everything else is the same: the story, the timing, the camera, the light and the sweets.
+
+WHAT HAPPENS
+   0.0 s   the snowman swings on its string; the camera glides over the crushed lollipop and behind the bear
+   5.1 s   the camera stops exactly where your picture was taken. He leans over the bear
+   6.2 s   he speaks, and the pale blue wave flows out of his mouth
+  10.0 s   for a second everything stands as in your picture
+  10.9 s   the bear faints
+  12.7 s   he snorts and looks at you
+
+IF YOU WANT TO ADD A VOICE
+These are the moments when his mouth opens for each word (seconds from the start):
+   I 6.2     LOATHE 6.7     YOUR 7.5     DE-CA-DENT 8.0 / 8.2 / 8.5     KIND 9.1     (snort 12.7)
+
+THE BLENDER FILE
+You need Blender 5.3 or newer. For a GTX 1070, switch the card on once under Edit > Preferences > System > Cycles Render Devices.
+- Play: press Space. On the left you see the picture from the camera, on the right the scene with the controls.
+- The working view shows plain colours, so that it stays fast. For the real light and materials, click the last of the four round buttons at the top right of a view ("Rendered").
+- One finished picture: go to a frame and press F12. Frame 248 is your original picture.
+- The whole film: Render > Render Animation. The 341 pictures are saved in a folder called "Still life pictures" beside the file. They look practically the same as in my film, which I rendered in parts to save time.
+- The coloured marks in the timeline show where each part begins.
+
+THINGS YOU CAN CHANGE
+The file opens in Pose Mode, which is for moving him. For everything below that is not him, switch to Object Mode first: press Ctrl Tab with the mouse over the right view. The same keys bring you back to Pose Mode once his rig is selected.
+- The speech bubble: click "Speech bubble control" in the list at the top right (collection "Speech bubble"), press N with the mouse over the right view, choose the tab "Item" and open "Properties" there. The sliders let the wave grow, the bubble swell and each word pop up. They are animated; right-click a slider and choose "Clear Keyframes" first if you want to set it by hand.
+- The sweets: open the collection "Candy" in the list and click "Lollipop (move it here)", "Orange figure, body (move it here)" or "Orange figure, head (move it here)". Press G to move it and R to turn it. The snowman hangs on "Snowman swings here". He and the biscuit bear are animated, so clear their keyframes first (as for the camera below), or they jump back.
+- His performance: it is the action "Still life scene" on the rig. All fourteen earlier actions are in the file too, so you can give him another one (see the READ ME of the main file).
+- The two colour edits and the hat switch work as in the main file (see its READ ME).
+- The camera: it only moves until frame 122. To place it yourself, select it, then right-click its Location in the side panel (N) and choose "Clear Keyframes", and the same for its Rotation.
+- The look (strong contrast, dark corners) is added after rendering. To see the plain picture, untick "Compositing" under Post Processing in the Output tab.
+
+WHAT I GUESSED
+- Everything your picture does not show: the backs of the sweets, the bear's face, the fridge beyond the edges of the picture, and the exact sizes. I worked those out from the perspective, taking Mr. Green Genes' size as the ruler.
+- The whole story and the timing. In your picture nobody moves, so all of it can be changed.
+- The lamps. I placed them so that the shadows and stripes fall as in your picture.
+
+WHAT DIFFERS FROM YOUR PICTURE
+- The pose of hat, eyes and teeth is that of the model.
+- His eyes keep the red you approved. In your picture it is stronger.
+- The orange figure looks a little less glassy and sugary, and the crumbs do not lie in exactly the same places.
+- The scene uses the medium-detail copy of him, the same one as in the videos.

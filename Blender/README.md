@@ -22,16 +22,17 @@ The fourteen actions are chomp, dance, doze off, eye roll, hat tip, hop in, idle
 | Folder | Contents |
 |---|---|
 | `Videos` | One video per action, all actions in a row, a little scene and a turntable |
-| `Still life scene` | The whole still life rebuilt in 3D: Blender file, 14-second film and still |
+| `Still life scene - squarer version` | The whole still life rebuilt in 3D: Blender file, 14-second film and still. He has the squarer left side of the real sculpture, so his outline follows the original photograph |
+| `Still life scene` | The first version of that scene, with the rounder left side of the main model |
 | `Other version - squarer left side` | The same model with the squarer left side of the real sculpture, with its own videos |
 | `Reference - old version with tape` | An earlier version with the real back, where the watermelon and the tape can be seen |
 | `Before and after` | Three corrections, before and after |
 | `Earlier pictures (steps 1 and 2)` | The grey model and the first materials beside the photos |
 
-![The still life rebuilt as a 3D scene](<Still life scene/Still life - 3D scene.png>)
+![The still life rebuilt as a 3D scene](<Still life scene - squarer version/Still life - 3D scene (squarer version).png>)
 
 ## Downloading
 
-`Still life scene.blend` is stored with [Git LFS](https://git-lfs.com). Install it before cloning, or download the file from its page on GitHub.
+`Still life scene.blend` and `Still life scene (squarer version).blend` are stored with [Git LFS](https://git-lfs.com). Install it before cloning, or download the files from their pages on GitHub.
 
-`Still life - original and 3D scene.png`, named in the scene's READ ME, is not included here because it shows the original photograph.
+The side by side pictures `Still life - original and 3D scene`, named in the READ MEs of both scenes, are not included here because they show the original photograph.
