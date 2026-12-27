@@ -2,6 +2,18 @@
 
 Mr. Green Genes is a character from the photograph *The Tyranny of Mr. Green Genes*. He began as a real sculpture: a watermelon covered in green beans, with olive eyes, baby corn teeth and a red cabbage hat.
 
+## Finished model
+
+[<img src="Blender/3%20-%20still%2C%20same%20angle%20as%20image%208.png" width="420" alt="Mr. Green Genes, the finished model rendered in Blender">](Blender)
+
+The finished CGI model is in the [`Blender`](Blender) folder. It is textured, rigged and animated, and built to look like the real sculpture in the reference photos. The folder holds:
+
+- the full-quality Blender file, and light .glb versions for other 3D programs
+- fourteen actions, such as snarl, shout, hat tip and sneeze, each with its own video
+- the original still life rebuilt as a 3D scene, with a 14-second film
+
+## Materials
+
 This repository holds the materials used to make a CGI model of him.
 
 ![Turnaround sheet](<turnarounds/Round Green Bean Monster Turnaround.png>)
@@ -28,4 +40,4 @@ Photos of the real sculpture. The 16 `reference image` files show the front and 
 
 ## Downloading
 
-The two Meshy files and the Hyper3D zip are stored with [Git LFS](https://git-lfs.com). Install it before cloning, or download those files one at a time from their pages on GitHub.
+The two Meshy files and the Hyper3D zip are stored with [Git LFS](https://git-lfs.com). Install it before cloning, or download those files one at a time from their pages on GitHub. The same goes for `Still life scene.blend` in the `Blender` folder.
