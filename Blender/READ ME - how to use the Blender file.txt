@@ -2,6 +2,8 @@ MR. GREEN GENES - how to use this file
 
 SHAPE: this is the main version. His left side (as you see him from the front) is rounded off to match the right side, and the hat brim follows it there. The version with the squarer left side, as on the real sculpture, is in its own folder. Everything else is the same in both.
 
+COLOURS: these are the new colours, the standard since 28 December 2026. Teeth, hat, olives, the dark leaf in the mouth and the grey backdrop no longer lean towards green. The beans are exactly as before. The slider "less_green" brings the old colours back (see "Three colour edits" below). The old files are kept in the folder "Old models (old colours)". The videos were made earlier and still show the old colours.
+
 WHAT YOU NEED
 Blender 5.3 or newer (free, blender.org). To render on a GTX 1070, the NVIDIA driver must be version 580 or newer. Switch the card on once under Edit > Preferences > System > Cycles Render Devices (OptiX or CUDA).
 
@@ -39,20 +41,23 @@ Every action begins and ends in the rest pose, so they follow one another withou
 4. Set "End" to the last frame of the last bar and press Space.
 The video "A little scene" shows what this can look like. It is Hop in, Suspicious side-eye, Sneeze, Laugh and Hat tip, one after the other, with a short rest in between.
 
-TWO COLOUR EDITS YOU CAN TURN BACK
+THREE COLOUR EDITS YOU CAN TURN BACK
+The green tint: the teeth were a lemon yellow and the hat had a grey-green shine. Now the teeth are golden as in photos 8 and 16, and the hat is wine red, its shine too.
 Following your original still life, the eyes are a stronger red and the eyebrows a dark olive. The red is deeper and less glaring than in the still life, so that it still looks like real pimento. On the real sculpture (and in the unedited photos) the red is darker and the eyebrows are as green as the other beans.
 1. In the view on the right, click the control "head": the wide yellow ring around him at the height of his mouth.
 2. Press N to open the side panel, go to the tab "Item" and click the small arrow beside "Properties".
 3. Drag a slider, or type a number:
   red_eyes        1 = stronger red, 0 = original red
   dark_eyebrows   1 = dark olive, 0 = original green
+  less_green      1 = new colours, without the green tint, 0 = old colours
 Values in between mix the two; save the file to keep your setting. Nothing is painted over, so you can go back and forth as often as you like. You see the change in the "Rendered" view and in finished pictures; the plain working view always shows the edited colours.
+The tab "Shading" shows him in the light of the studio. Blender's own preview light would mirror a green forest in the hat.
 
 THE CONTROLS
 They are the yellow lines in the view on the right. Click one, then press G to move it or R to turn it. (This works in Pose Mode. Ctrl Tab switches between Pose Mode and Object Mode; the rig must be selected.)
 "Left" and "right" are as you see him from the front.
   root         moves and turns everything
-  head         turn, tilt and move the whole head. Its settings "red_eyes" and "dark_eyebrows" are the two colour edits (see above)
+  head         turn, tilt and move the whole head. Its settings "red_eyes", "dark_eyebrows" and "less_green" are the three colour edits (see above)
   squash       move it up or down: stretch or squash. Move it sideways: he leans
   jaw          move it down: the lower teeth drop and the purple leaf behind them shows. Move it up: the teeth close
   eye_target   move it: both eyes follow. Its setting "follow_head" makes it travel with the head, "pop" pushes the eyes out
@@ -68,4 +73,4 @@ In the Outliner (top right), open "Mr Green Genes": tick "Light model (fast posi
 
 CHANGE COLOURS OR TEXTURES LATER
 Switch to Object Mode (Ctrl Tab), click a part and open the Material tab. Nothing in the rig or the animations depends on the materials, so you can change them at any time. The base colours are painted per point in the colour attribute "col"; the fine patterns are made by the material itself. No photo is used on the model.
-The light .glb files have their own finished pictures (textures): one file has the two colour edits, the other one ("original colours") does not. They do not change by themselves when you change a material here; the Python scripts that make them are in the backup zip, in the folder "scripts".
+The light .glb files have their own finished pictures (textures), both without the green tint: one has the edited eyes and eyebrows, the other one ("original colours") has them as on the real sculpture. The pictures do not change by themselves when you change a material here; the Python scripts that make them are in the backup zips, in the folder "scripts".

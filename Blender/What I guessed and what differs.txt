@@ -48,6 +48,7 @@ STILL NOT AN EXACT MATCH
 Look
 - The beans are a little smoother and more even than the real ones, and the corn kernels a little neater.
 - The shine on the olives is slightly softer, and the photos have more contrast.
+- The teeth have the stronger yellow of photo 16; in photo 8 they are paler and creamier. The red of the hat lies between the brownish red of photo 8 and the plum of photo 16.
 - The left eyebrow shows a few faint parallel lines that the real bean does not have.
 
 Shape (small things)
@@ -59,9 +60,11 @@ Shape (small things)
 
 The light .glb files
 - Light cannot pass through the vegetables in this format, so beans and corn look a little harder than in Blender. Fine relief is in the textures, not in the shape.
+- The hat is a little less shiny there than in Blender, because this format cannot hold a wine-coloured shine.
 
 The videos
-- They use a medium-detail copy of the model with the same colours; the difference is hard to see. There is no motion blur.
+- They show the old colours, because they were made before the green tint was taken out of teeth, hat and olives. Only "Turntable (new colours)" shows the new ones.
+- They use a medium-detail copy of the model; the difference is hard to see. There is no motion blur.
 - In Sneeze, the hat flies out of the picture for a moment, and Hop in begins with an empty picture. Both are meant to be like that.
 
 There is also a version with the squarer left side of the real sculpture, in its own folder. All other points in this list apply to it too.
