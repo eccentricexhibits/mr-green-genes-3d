@@ -1,0 +1,16 @@
+MR. GREEN GENES - the old models
+
+These are the models as they were before 28 December 2026, when I took the green tint out of teeth, hat and olives. They are exact copies of the earlier files; only the file names are new.
+Shape, controls and the fourteen actions are the same as in the new files. Only the colours differ. The READ ME in the main folder applies here too, except for the slider "less_green", which these files do not have.
+
+IN BOTH FOLDERS
+  ... (... old colours).blend                                             full quality
+  ... (... old colours, light).glb                                        light version with all fourteen actions
+  ... (... old colours, light, original eyes and eyebrows).glb            the same, with eyes and eyebrows as on the real sculpture
+  Still, same angle as image 8 (... old colours).png
+
+"Rounder (main version)" is the version with his left side rounded off, "Squarer left side" the one with the shape of the real sculpture.
+
+ALSO IN THE OLD COLOURS
+- the videos of the actions, in the folders "Videos"
+- the film, the pictures and the old Blender file of the still life, in the two folders "Still life scene ..."
