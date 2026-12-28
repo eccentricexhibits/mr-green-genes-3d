@@ -6,8 +6,14 @@ IN THIS FOLDER
   Still life scene.mp4                          the film: 14 seconds, 24 pictures per second, no sound
   Still life - original and 3D scene.png        your picture beside the scene
   Still life - 3D scene.png                     the scene on its own, three times the size of the original picture
-  Still life scene.blend                        the Blender file
+  Still life scene (new colours).blend          the Blender file with the new colours; use this one
+  Still life scene.blend                        the old Blender file, which the film and the pictures were made with
   Scripts of the scene (backup).zip             my working files, in case we go on with this later. You do not need to open it
+
+OLD AND NEW COLOURS
+On 28 December 2026 I took the green tint out of his teeth, hat and olives and the dark leaf in his mouth. "Still life scene (new colours).blend" has these colours. The film and the two pictures were made before that and show the old ones. Whatever you render from the new file has the new colours.
+The light in this scene is strong, so his teeth are also a little darker here than in the main file. That brings them closer to your picture.
+To go back: click his control "head", press N with the mouse over the right view, open the tab "Item" and then "Properties", and set "less_green" to 0. You see the change in the "Rendered" view and in finished pictures. The plain working view always shows the new colours.
 
 WHAT HAPPENS
    0.0 s   the snowman swings on its string; the camera glides over the crushed lollipop and behind the bear
@@ -26,7 +32,7 @@ You need Blender 5.3 or newer. For a GTX 1070, switch the card on once under Edi
 - Play: press Space. On the left you see the picture from the camera, on the right the scene with the controls.
 - The working view shows plain colours, so that it stays fast. For the real light and materials, click the last of the four round buttons at the top right of a view ("Rendered").
 - One finished picture: go to a frame and press F12. Frame 248 is your original picture.
-- The whole film: Render > Render Animation. The 341 pictures are saved in a folder called "Still life pictures" beside the file. They look practically the same as in my film, which I rendered in parts to save time.
+- The whole film: Render > Render Animation. The 341 pictures are saved beside the file, in a folder called "Still life pictures (new colours)" (old file: "Still life pictures"). From the old file they look practically the same as in my film, which I rendered in parts to save time; from the new file they have the new colours.
 - The coloured marks in the timeline show where each part begins.
 
 THINGS YOU CAN CHANGE
@@ -34,7 +40,7 @@ The file opens in Pose Mode, which is for moving him. For everything below that 
 - The speech bubble: click "Speech bubble control" in the list at the top right (collection "Speech bubble"), press N with the mouse over the right view, choose the tab "Item" and open "Properties" there. The sliders let the wave grow, the bubble swell and each word pop up. They are animated; right-click a slider and choose "Clear Keyframes" first if you want to set it by hand.
 - The sweets: open the collection "Candy" in the list and click "Lollipop (move it here)", "Orange figure, body (move it here)" or "Orange figure, head (move it here)". Press G to move it and R to turn it. The snowman hangs on "Snowman swings here". He and the biscuit bear are animated, so clear their keyframes first (as for the camera below), or they jump back.
 - His performance: it is the action "Still life scene" on the rig. All fourteen earlier actions are in the file too, so you can give him another one (see the READ ME of the main file).
-- The two colour edits and the hat switch work as in the main file.
+- The colour edits and the hat switch work as in the main file (see its READ ME). The old Blender file has no "less_green".
 - The camera: it only moves until frame 122. To place it yourself, select it, then right-click its Location in the side panel (N) and choose "Clear Keyframes", and the same for its Rotation.
 - The look (strong contrast, dark corners) is added after rendering. To see the plain picture, untick "Compositing" under Post Processing in the Output tab.
 

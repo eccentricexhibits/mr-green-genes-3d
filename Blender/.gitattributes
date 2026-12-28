@@ -1,2 +1,4 @@
 Still[[:space:]]life[[:space:]]scene/Still[[:space:]]life[[:space:]]scene.blend filter=lfs diff=lfs merge=lfs -text
 Still[[:space:]]life[[:space:]]scene[[:space:]]-[[:space:]]squarer[[:space:]]version/Still[[:space:]]life[[:space:]]scene[[:space:]](squarer[[:space:]]version).blend filter=lfs diff=lfs merge=lfs -text
+Still[[:space:]]life[[:space:]]scene/Still[[:space:]]life[[:space:]]scene[[:space:]](new[[:space:]]colours).blend filter=lfs diff=lfs merge=lfs -text
+Still[[:space:]]life[[:space:]]scene[[:space:]]-[[:space:]]squarer[[:space:]]version/Still[[:space:]]life[[:space:]]scene[[:space:]](squarer[[:space:]]version,[[:space:]]new[[:space:]]colours).blend filter=lfs diff=lfs merge=lfs -text
