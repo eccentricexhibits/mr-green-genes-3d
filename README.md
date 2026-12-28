@@ -40,4 +40,4 @@ Photos of the real sculpture. The 16 `reference image` files show the front and 
 
 ## Downloading
 
-The two Meshy files and the Hyper3D zip are stored with [Git LFS](https://git-lfs.com). Install it before cloning, or download those files one at a time from their pages on GitHub. The same goes for the two still life `.blend` files in the `Blender` folder.
+The two Meshy files and the Hyper3D zip are stored with [Git LFS](https://git-lfs.com). Install it before cloning, or download those files one at a time from their pages on GitHub. The same goes for the four still life `.blend` files in the `Blender` folder.
