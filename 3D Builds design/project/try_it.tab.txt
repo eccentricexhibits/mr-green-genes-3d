@@ -1,0 +1,1055 @@
+{
+ "title": "Try it",
+ "about": "He guards his vegetable patch",
+ "show": "world",
+ "format": "3.154",
+ "physics": 8,
+ "result": "simulated",
+ "scaleProp": false,
+ "floor": {
+  "material": "soil"
+ },
+ "place": {
+  "sky": "fair",
+  "land": [
+   {
+    "material": "plowed_field",
+    "beyond": 2600
+   },
+   {
+    "material": "wood_chips",
+    "path": [
+     [
+      -20000,
+      2300
+     ],
+     [
+      20000,
+      2300
+     ]
+    ],
+    "width": 700
+   }
+  ],
+  "scatter": [
+   {
+    "model": "lettuce",
+    "path": [
+     [
+      -2300,
+      520
+     ],
+     [
+      -300,
+      520
+     ]
+    ],
+    "every": [
+     420,
+     420
+    ]
+   },
+   {
+    "model": "lettuce",
+    "path": [
+     [
+      520,
+      560
+     ],
+     [
+      2600,
+      560
+     ]
+    ],
+    "every": [
+     430,
+     430
+    ]
+   },
+   {
+    "model": "lettuce",
+    "path": [
+     [
+      -2600,
+      1150
+     ],
+     [
+      2600,
+      1150
+     ]
+    ],
+    "every": [
+     440,
+     440
+    ]
+   },
+   {
+    "model": "tulips",
+    "path": [
+     [
+      -2600,
+      1750
+     ],
+     [
+      2600,
+      1750
+     ]
+    ],
+    "every": [
+     420,
+     420
+    ]
+   },
+   {
+    "model": "corn",
+    "path": [
+     [
+      -6000,
+      3300
+     ],
+     [
+      6000,
+      3300
+     ]
+    ],
+    "every": [
+     700,
+     700
+    ]
+   },
+   {
+    "model": "corn",
+    "path": [
+     [
+      -6000,
+      4000
+     ],
+     [
+      6000,
+      4000
+     ]
+    ],
+    "every": [
+     700,
+     700
+    ]
+   },
+   {
+    "model": "picket_fence",
+    "path": [
+     [
+      -9000,
+      5200
+     ],
+     [
+      9000,
+      5200
+     ]
+    ]
+   },
+   {
+    "model": "slender_tree",
+    "beyond": 16000,
+    "within": 60000,
+    "count": 26
+   }
+  ]
+ },
+ "materials": {
+  "Red cabbage leaf, glazed": {
+   "like": "soft",
+   "friction": 0.5
+  },
+  "Olive, glazed skin": {
+   "like": "soft",
+   "friction": 0.5
+  },
+  "Watermelon rind, glazed": {
+   "like": "soft",
+   "friction": 0.5
+  },
+  "Green bean, matte": {
+   "like": "soft",
+   "friction": 0.5
+  },
+  "Red cabbage leaf, satin": {
+   "like": "soft",
+   "friction": 0.5
+  },
+  "Baby corn, satin": {
+   "like": "soft",
+   "friction": 0.5
+  },
+  "Frosted tape": {
+   "like": "soft",
+   "friction": 0.4
+  }
+ },
+ "design": {
+  "fixed": true,
+  "finish": {
+   "left_eye": "gloss",
+   "right_eye": "gloss",
+   "crown": "gloss"
+  },
+  "standIns": {
+   "watermelon": [
+    {
+     "ball": [
+      150,
+      150,
+      150
+     ],
+     "at": [
+      0,
+      0,
+      92
+     ]
+    }
+   ],
+   "crown": [
+    {
+     "ball": [
+      92,
+      100,
+      46
+     ],
+     "at": [
+      0,
+      6,
+      188
+     ]
+    }
+   ],
+   "beans": [],
+   "finished_beans": [],
+   "upper_lip": [],
+   "upper_teeth": [],
+   "lower_teeth": [],
+   "mouth_leaf": [],
+   "lower_mouth_leaf": [],
+   "brim": [],
+   "hat_inside": [],
+   "left_pimento": [],
+   "right_pimento": [],
+   "finished_back_leaf": [],
+   "neck_turn": [],
+   "neck_nod": []
+  }
+ },
+ "joints": {
+  "head_turn": {
+   "friction": "0.12 N·m"
+  },
+  "head_nod": {
+   "friction": "0.7 N·m"
+  },
+  "head_tilt": {
+   "friction": "0.7 N·m"
+  },
+  "jaw_open": {
+   "friction": "0.4 N"
+  },
+  "hat_tilt": {
+   "friction": "0.15 N·m"
+  },
+  "hat_tilt.x": {
+   "friction": "4 N"
+  },
+  "left_eye_side": {
+   "friction": "0.004 N·m"
+  },
+  "left_eye_up": {
+   "friction": "0.004 N·m"
+  },
+  "left_brow_angle": {
+   "friction": "0.003 N·m"
+  },
+  "left_brow_angle.x": {
+   "friction": "0.08 N"
+  },
+  "right_eye_side": {
+   "friction": "0.004 N·m"
+  },
+  "right_eye_up": {
+   "friction": "0.004 N·m"
+  },
+  "right_brow_angle": {
+   "friction": "0.003 N·m"
+  },
+  "right_brow_angle.x": {
+   "friction": "0.08 N"
+  }
+ },
+ "camera": {
+  "from": [
+   6,
+   8
+  ],
+  "at": [
+   84,
+   0,
+   108
+  ],
+  "span": 560
+ },
+ "props": {
+  "can": {
+   "model": "watering_can",
+   "at": [
+    -400,
+    640,
+    3
+   ],
+   "turn": [
+    0,
+    0,
+    205
+   ]
+  },
+  "salad": {
+   "model": "lettuce",
+   "size": 0.42,
+   "at": [
+    158,
+    -52,
+    0
+   ],
+   "turn": [
+    0,
+    0,
+    40
+   ],
+   "fixed": true
+  }
+ },
+ "scenes": [
+  {
+   "title": "Rabbit raid",
+   "seconds": 14.7,
+   "expect": [
+    "design stays upright"
+   ],
+   "inputs": [
+    "130 mm <= watermelon.xsize <= 170 mm",
+    "all.zmax <= 235 mm"
+   ],
+   "actors": {
+    "bunny": {
+     "model": "rabbit",
+     "at": [
+      900,
+      -330,
+      0
+     ],
+     "facing": 160
+    }
+   },
+   "steps": [
+    {
+     "t": 0.3,
+     "for": 2.2,
+     "actor": "bunny",
+     "to": [
+      368,
+      -138,
+      0
+     ],
+     "facing": 158
+    },
+    {
+     "t": 0.5,
+     "for": 0.25,
+     "drive": "left_eye_side",
+     "to": -20
+    },
+    {
+     "t": 0.5,
+     "for": 0.25,
+     "drive": "right_eye_side",
+     "to": -20
+    },
+    {
+     "t": 1.3,
+     "for": 0.25,
+     "drive": "left_eye_side",
+     "to": 0
+    },
+    {
+     "t": 1.3,
+     "for": 0.25,
+     "drive": "right_eye_side",
+     "to": 0
+    },
+    {
+     "t": 1.75,
+     "for": 0.3,
+     "drive": "left_eye_side",
+     "to": 24
+    },
+    {
+     "t": 1.75,
+     "for": 0.3,
+     "drive": "right_eye_side",
+     "to": 24
+    },
+    {
+     "t": 2.7,
+     "for": 1.8,
+     "actor": "bunny",
+     "pose": "eat",
+     "look": "salad"
+    },
+    {
+     "t": 2.9,
+     "for": 0.8,
+     "drive": "head_turn",
+     "to": 9
+    },
+    {
+     "t": 2.9,
+     "for": 0.8,
+     "drive": "head_tilt",
+     "to": 6
+    },
+    {
+     "t": 3.2,
+     "for": 0.35,
+     "drive": "right_brow_angle",
+     "to": -15
+    },
+    {
+     "t": 3.2,
+     "for": 0.35,
+     "drive": "left_brow_angle.x",
+     "to": 3
+    },
+    {
+     "t": 3.2,
+     "for": 0.35,
+     "drive": "left_brow_angle",
+     "to": -8
+    },
+    {
+     "t": 4.7,
+     "for": 0.3,
+     "drive": "head_turn",
+     "to": 42,
+     "button": "Scare the rabbit"
+    },
+    {
+     "t": 4.7,
+     "for": 0.3,
+     "drive": "head_tilt",
+     "to": 0
+    },
+    {
+     "t": 4.7,
+     "for": 0.3,
+     "drive": "head_nod",
+     "to": 8
+    },
+    {
+     "t": 4.7,
+     "for": 0.2,
+     "drive": "left_eye_side",
+     "to": 14
+    },
+    {
+     "t": 4.7,
+     "for": 0.2,
+     "drive": "right_eye_side",
+     "to": 14
+    },
+    {
+     "t": 4.7,
+     "for": 0.2,
+     "drive": "left_eye_up",
+     "to": 6
+    },
+    {
+     "t": 4.7,
+     "for": 0.2,
+     "drive": "right_eye_up",
+     "to": 6
+    },
+    {
+     "t": 4.7,
+     "for": 0.2,
+     "drive": "left_brow_angle",
+     "to": 0
+    },
+    {
+     "t": 4.7,
+     "for": 0.2,
+     "drive": "right_brow_angle",
+     "to": 0
+    },
+    {
+     "t": 4.92,
+     "for": 0.2,
+     "drive": "hat_tilt.x",
+     "to": 25
+    },
+    {
+     "t": 4.94,
+     "for": 0.2,
+     "drive": "hat_tilt",
+     "to": -6
+    },
+    {
+     "t": 4.96,
+     "for": 0.16,
+     "drive": "jaw_open",
+     "to": 14
+    },
+    {
+     "t": 5.1,
+     "for": 0.15,
+     "drive": "left_brow_angle",
+     "to": -14
+    },
+    {
+     "t": 5.1,
+     "for": 0.15,
+     "drive": "right_brow_angle",
+     "to": 14
+    },
+    {
+     "t": 5.1,
+     "for": 1.2,
+     "actor": "bunny",
+     "to": [
+      760,
+      -300,
+      0
+     ],
+     "jump": true,
+     "facing": -20
+    },
+    {
+     "t": 5.3,
+     "for": 0.22,
+     "drive": "head_tilt",
+     "to": 7
+    },
+    {
+     "t": 5.56,
+     "for": 0.22,
+     "drive": "head_tilt",
+     "to": -7
+    },
+    {
+     "t": 5.82,
+     "for": 0.22,
+     "drive": "head_tilt",
+     "to": 7
+    },
+    {
+     "t": 6.08,
+     "for": 0.22,
+     "drive": "head_tilt",
+     "to": -6
+    },
+    {
+     "t": 6.34,
+     "for": 0.22,
+     "drive": "head_tilt",
+     "to": 0
+    },
+    {
+     "t": 5.45,
+     "for": 0.15,
+     "drive": "jaw_open",
+     "to": 6.3
+    },
+    {
+     "t": 5.67,
+     "for": 0.15,
+     "drive": "jaw_open",
+     "to": 14
+    },
+    {
+     "t": 5.92,
+     "for": 0.15,
+     "drive": "jaw_open",
+     "to": 6.3
+    },
+    {
+     "t": 6.14,
+     "for": 0.15,
+     "drive": "jaw_open",
+     "to": 14
+    },
+    {
+     "t": 6.4,
+     "for": 1.5,
+     "actor": "bunny",
+     "to": [
+      1600,
+      -520,
+      0
+     ]
+    },
+    {
+     "t": 6.65,
+     "for": 0.2,
+     "drive": "left_brow_angle",
+     "to": 0
+    },
+    {
+     "t": 6.65,
+     "for": 0.2,
+     "drive": "right_brow_angle",
+     "to": 0
+    },
+    {
+     "t": 6.65,
+     "for": 0.2,
+     "drive": "left_brow_angle.x",
+     "to": 0
+    },
+    {
+     "t": 6.9,
+     "for": 0.3,
+     "drive": "hat_tilt",
+     "to": 0
+    },
+    {
+     "t": 6.95,
+     "for": 0.35,
+     "drive": "hat_tilt.x",
+     "to": 0
+    },
+    {
+     "t": 7.0,
+     "for": 0.35,
+     "drive": "jaw_open",
+     "to": 0
+    },
+    {
+     "t": 7.6,
+     "for": 0.9,
+     "drive": "head_turn",
+     "to": 0
+    },
+    {
+     "t": 7.6,
+     "for": 0.9,
+     "drive": "head_nod",
+     "to": 0
+    },
+    {
+     "t": 7.6,
+     "for": 0.4,
+     "drive": "left_eye_side",
+     "to": 0
+    },
+    {
+     "t": 7.6,
+     "for": 0.4,
+     "drive": "right_eye_side",
+     "to": 0
+    },
+    {
+     "t": 7.6,
+     "for": 0.4,
+     "drive": "left_eye_up",
+     "to": 0
+    },
+    {
+     "t": 7.6,
+     "for": 0.4,
+     "drive": "right_eye_up",
+     "to": 0
+    },
+    {
+     "t": 8.7,
+     "for": 0.3,
+     "drive": "head_nod",
+     "to": 7
+    },
+    {
+     "t": 9.1,
+     "for": 0.35,
+     "drive": "head_nod",
+     "to": 0
+    },
+    {
+     "t": 10.1,
+     "for": 2.4,
+     "actor": "bunny",
+     "to": [
+      368,
+      -138,
+      0
+     ],
+     "facing": 158,
+     "button": "Let it come back"
+    },
+    {
+     "t": 11.3,
+     "for": 0.3,
+     "drive": "left_eye_side",
+     "to": 24
+    },
+    {
+     "t": 11.3,
+     "for": 0.3,
+     "drive": "right_eye_side",
+     "to": 24
+    },
+    {
+     "t": 12.8,
+     "for": 1.6,
+     "actor": "bunny",
+     "pose": "eat",
+     "look": "salad"
+    },
+    {
+     "t": 12.7,
+     "for": 0.4,
+     "drive": "right_brow_angle",
+     "to": -15
+    },
+    {
+     "t": 12.7,
+     "for": 0.4,
+     "drive": "left_brow_angle.x",
+     "to": 3
+    },
+    {
+     "t": 12.7,
+     "for": 0.7,
+     "drive": "head_turn",
+     "to": 9
+    },
+    {
+     "t": 12.7,
+     "for": 0.7,
+     "drive": "head_tilt",
+     "to": 6
+    }
+   ]
+  },
+  {
+   "title": "Screen test",
+   "seconds": 21.04,
+   "expect": [
+    "design stays upright"
+   ],
+   "inputs": [
+    "130 mm <= watermelon.xsize <= 170 mm",
+    "all.zmax <= 235 mm"
+   ],
+   "camera": {
+    "from": [
+     -10,
+     7
+    ],
+    "at": [
+     0,
+     0,
+     104
+    ],
+    "span": 420
+   },
+   "steps": [
+    {
+     "t": 0.6,
+     "for": 0.3,
+     "drive": "left_eye_side",
+     "to": 25,
+     "button": "Roll his eyes"
+    },
+    {
+     "t": 0.6,
+     "for": 0.3,
+     "drive": "right_eye_side",
+     "to": 25
+    },
+    {
+     "t": 1.1,
+     "for": 0.3,
+     "drive": "left_eye_up",
+     "to": 18
+    },
+    {
+     "t": 1.1,
+     "for": 0.3,
+     "drive": "right_eye_up",
+     "to": 18
+    },
+    {
+     "t": 1.1,
+     "for": 0.3,
+     "drive": "left_eye_side",
+     "to": 14
+    },
+    {
+     "t": 1.1,
+     "for": 0.3,
+     "drive": "right_eye_side",
+     "to": 14
+    },
+    {
+     "t": 1.45,
+     "for": 0.3,
+     "drive": "left_eye_side",
+     "to": -14
+    },
+    {
+     "t": 1.45,
+     "for": 0.3,
+     "drive": "right_eye_side",
+     "to": -14
+    },
+    {
+     "t": 1.8,
+     "for": 0.3,
+     "drive": "left_eye_side",
+     "to": -25
+    },
+    {
+     "t": 1.8,
+     "for": 0.3,
+     "drive": "right_eye_side",
+     "to": -25
+    },
+    {
+     "t": 1.8,
+     "for": 0.3,
+     "drive": "left_eye_up",
+     "to": 0
+    },
+    {
+     "t": 1.8,
+     "for": 0.3,
+     "drive": "right_eye_up",
+     "to": 0
+    },
+    {
+     "t": 2.2,
+     "for": 0.3,
+     "drive": "left_eye_up",
+     "to": -18
+    },
+    {
+     "t": 2.2,
+     "for": 0.3,
+     "drive": "right_eye_up",
+     "to": -18
+    },
+    {
+     "t": 2.2,
+     "for": 0.3,
+     "drive": "left_eye_side",
+     "to": 0
+    },
+    {
+     "t": 2.2,
+     "for": 0.3,
+     "drive": "right_eye_side",
+     "to": 0
+    },
+    {
+     "t": 2.7,
+     "for": 0.3,
+     "drive": "left_eye_up",
+     "to": 0
+    },
+    {
+     "t": 2.7,
+     "for": 0.3,
+     "drive": "right_eye_up",
+     "to": 0
+    },
+    {
+     "t": 3.6,
+     "for": 0.3,
+     "drive": "left_brow_angle.x",
+     "to": 3,
+     "button": "Work his brows"
+    },
+    {
+     "t": 3.6,
+     "for": 0.3,
+     "drive": "left_brow_angle",
+     "to": -14
+    },
+    {
+     "t": 3.6,
+     "for": 0.3,
+     "drive": "right_brow_angle",
+     "to": -18
+    },
+    {
+     "t": 4.2,
+     "for": 0.3,
+     "drive": "left_brow_angle.x",
+     "to": 0
+    },
+    {
+     "t": 4.2,
+     "for": 0.3,
+     "drive": "left_brow_angle",
+     "to": 18
+    },
+    {
+     "t": 4.2,
+     "for": 0.3,
+     "drive": "right_brow_angle",
+     "to": 0
+    },
+    {
+     "t": 4.8,
+     "for": 0.3,
+     "drive": "left_brow_angle",
+     "to": -14
+    },
+    {
+     "t": 4.8,
+     "for": 0.3,
+     "drive": "right_brow_angle",
+     "to": -18
+    },
+    {
+     "t": 5.4,
+     "for": 0.35,
+     "drive": "left_brow_angle",
+     "to": 0
+    },
+    {
+     "t": 5.4,
+     "for": 0.35,
+     "drive": "right_brow_angle",
+     "to": 0
+    },
+    {
+     "t": 6.35,
+     "for": 0.35,
+     "drive": "jaw_open",
+     "to": 14,
+     "button": "Open wide"
+    },
+    {
+     "t": 7.35,
+     "for": 0.14,
+     "drive": "jaw_open",
+     "to": 0
+    },
+    {
+     "t": 7.6,
+     "for": 0.14,
+     "drive": "jaw_open",
+     "to": 8.4
+    },
+    {
+     "t": 7.85,
+     "for": 0.14,
+     "drive": "jaw_open",
+     "to": 0
+    },
+    {
+     "t": 8.07,
+     "for": 0.14,
+     "drive": "jaw_open",
+     "to": 8.4
+    },
+    {
+     "t": 8.3,
+     "for": 0.14,
+     "drive": "jaw_open",
+     "to": 0
+    },
+    {
+     "t": 9.04,
+     "for": 0.4,
+     "drive": "hat_tilt.x",
+     "to": 25,
+     "button": "Tip his hat"
+    },
+    {
+     "t": 9.34,
+     "for": 0.35,
+     "drive": "hat_tilt",
+     "to": 10
+    },
+    {
+     "t": 9.14,
+     "for": 0.4,
+     "drive": "head_nod",
+     "to": 8
+    },
+    {
+     "t": 10.24,
+     "for": 0.4,
+     "drive": "hat_tilt",
+     "to": 0
+    },
+    {
+     "t": 10.54,
+     "for": 0.4,
+     "drive": "hat_tilt.x",
+     "to": 0
+    },
+    {
+     "t": 10.24,
+     "for": 0.4,
+     "drive": "head_nod",
+     "to": 0
+    },
+    {
+     "t": 11.54,
+     "for": 2.2,
+     "drive": "head_turn",
+     "to": 180,
+     "button": "Turn right round"
+    },
+    {
+     "t": 14.34,
+     "for": 2.2,
+     "drive": "head_turn",
+     "to": 0
+    },
+    {
+     "t": 17.14,
+     "for": 0.4,
+     "drive": "head_nod",
+     "to": 14,
+     "button": "Nod and sway"
+    },
+    {
+     "t": 17.64,
+     "for": 0.6,
+     "drive": "head_nod",
+     "to": -14
+    },
+    {
+     "t": 18.34,
+     "for": 0.4,
+     "drive": "head_nod",
+     "to": 0
+    },
+    {
+     "t": 18.84,
+     "for": 0.4,
+     "drive": "head_tilt",
+     "to": 14
+    },
+    {
+     "t": 19.34,
+     "for": 0.6,
+     "drive": "head_tilt",
+     "to": -14
+    },
+    {
+     "t": 20.04,
+     "for": 0.4,
+     "drive": "head_tilt",
+     "to": 0
+    }
+   ]
+  }
+ ]
+}

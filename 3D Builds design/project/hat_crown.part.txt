@@ -1,0 +1,64 @@
+partdown 2
+part "Hat crown (red cabbage)" {
+  material "Red cabbage leaf, satin" (density: 0.00095 g/mm3)
+  color "#450e24"
+  // Sheen
+  sheen = import("hat_crown_sheen.stl", unit: "mm")
+  // Shadow inside
+  shadow_inside = import("hat_crown_shadow_inside.stl", unit: "mm")
+  // Cream light
+  cream_light = import("hat_crown_cream_light.stl", unit: "mm")
+  // Stem ring
+  stem_ring = import("hat_crown_stem_ring.stl", unit: "mm")
+  // Stem skin
+  stem_skin = import("hat_crown_stem_skin.stl", unit: "mm")
+  // Leaf a
+  leaf_a = import("hat_crown_leaf_a.stl", unit: "mm")
+  // Inner leaf
+  inner_leaf = import("hat_crown_inner_leaf.stl", unit: "mm")
+  // Cream
+  cream = import("hat_crown_cream.stl", unit: "mm")
+  // Stem heart
+  stem_heart = import("hat_crown_stem_heart.stl", unit: "mm")
+  // Torn edges
+  torn_edges = import("hat_crown_torn_edges.stl", unit: "mm")
+  // Cut stem
+  cut_stem = import("hat_crown_cut_stem.stl", unit: "mm")
+  // Wine lit
+  wine_lit = import("hat_crown_wine_lit.stl", unit: "mm")
+  // Bloom
+  bloom = import("hat_crown_bloom.stl", unit: "mm")
+  // Wine
+  wine = import("hat_crown_wine.stl", unit: "mm")
+  // Wine brightest
+  wine_brightest = import("hat_crown_wine_brightest.stl", unit: "mm")
+  // Inner leaf shade
+  inner_leaf_shade = import("hat_crown_inner_leaf_shade.stl", unit: "mm")
+  // Plum
+  plum = import("hat_crown_plum.stl", unit: "mm")
+  // Dusk deep
+  dusk_deep = import("hat_crown_dusk_deep.stl", unit: "mm")
+  // Dusk
+  dusk = import("hat_crown_dusk.stl", unit: "mm")
+  color sheen "#564957"
+  color shadow_inside "#170509"
+  color cream_light "#bdae90"
+  color stem_ring "#ab8650"
+  color stem_skin "#8d6f68"
+  color leaf_a "#331d27"
+  color inner_leaf "#5d102d"
+  color cream "#a89878"
+  color stem_heart "#cabd95"
+  color torn_edges "#7f5d64"
+  color cut_stem "#bca678"
+  color wine_lit "#610f2c"
+  color bloom "#39252e"
+  color wine "#3f0e23"
+  color wine_brightest "#560e29"
+  color inner_leaf_shade "#4a0e25"
+  color plum "#360e20"
+  color dusk_deep "#2d131f"
+  color dusk "#300f1e"
+  frame seat = place(origin: [0.000, 0.000, 116.415], z: [0.0000, -0.8290, 0.5592], x: [0.0000, 0.5592, 0.8290])
+  frame origin = place(origin: [0.000, 0.000, 0.000], z: [0.0000, 0.0000, 1.0000], x: [1.0000, 0.0000, 0.0000])
+}

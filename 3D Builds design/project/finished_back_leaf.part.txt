@@ -1,0 +1,30 @@
+partdown 2
+part "Finished back: brim leaf" {
+  material "Red cabbage leaf, satin" (density: 0.00095 g/mm3)
+  color "#360e20"
+  // Bloom
+  bloom = import("finished_back_leaf_bloom.stl", unit: "mm")
+  // Wine brightest
+  wine_brightest = import("finished_back_leaf_wine_brightest.stl", unit: "mm")
+  // Dusk deep
+  dusk_deep = import("finished_back_leaf_dusk_deep.stl", unit: "mm")
+  // Inner leaf shade
+  inner_leaf_shade = import("finished_back_leaf_inner_leaf_shade.stl", unit: "mm")
+  // Leaf real
+  leaf_real = import("finished_back_leaf_leaf_real.stl", unit: "mm")
+  // Wine
+  wine = import("finished_back_leaf_wine.stl", unit: "mm")
+  // Dusk
+  dusk = import("finished_back_leaf_dusk.stl", unit: "mm")
+  // Plum
+  plum = import("finished_back_leaf_plum.stl", unit: "mm")
+  color bloom "#39252e"
+  color wine_brightest "#560e29"
+  color dusk_deep "#2d131f"
+  color inner_leaf_shade "#4a0e25"
+  color leaf_real "#4e192d"
+  color wine "#3f0e23"
+  color dusk "#300f1e"
+  frame seat = place(origin: [0.000, 0.000, 116.415], z: [0.0000, -0.8290, 0.5592], x: [0.0000, 0.5592, 0.8290])
+  frame origin = place(origin: [0.000, 0.000, 0.000], z: [0.0000, 0.0000, 1.0000], x: [1.0000, 0.0000, 0.0000])
+}

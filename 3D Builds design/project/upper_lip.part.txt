@@ -1,0 +1,23 @@
+partdown 2
+part "Upper lip beans" {
+  material "Green bean, matte" (density: 0.00095 g/mm3)
+  color "#6b7f31"
+  // Stem end
+  stem_end = import("upper_lip_stem_end.stl", unit: "mm")
+  // Inside ends
+  inside_ends = import("upper_lip_inside_ends.stl", unit: "mm")
+  // Broken ends
+  broken_ends = import("upper_lip_broken_ends.stl", unit: "mm")
+  // Seams
+  seams = import("upper_lip_seams.stl", unit: "mm")
+  // Pod 2
+  pod_2 = import("upper_lip_pod_2.stl", unit: "mm")
+  // Pod 1
+  pod_1 = import("upper_lip_pod_1.stl", unit: "mm")
+  color stem_end "#b9a67c"
+  color inside_ends "#3d4c1e"
+  color broken_ends "#83953f"
+  color seams "#4c5f27"
+  color pod_2 "#75853a"
+  frame origin = place(origin: [0.000, 0.000, 0.000], z: [0.0000, 0.0000, 1.0000], x: [1.0000, 0.0000, 0.0000])
+}

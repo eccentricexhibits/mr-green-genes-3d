@@ -1,0 +1,38 @@
+partdown 2
+part "Green beans (front and sides)" {
+  material "Green bean, matte" (density: 0.00095 g/mm3)
+  color "#6f8935"
+  // Deep layer
+  deep_layer = import("beans_front_deep_layer.stl", unit: "mm")
+  // Brown ends
+  brown_ends = import("beans_front_brown_ends.stl", unit: "mm")
+  // Cut ends
+  cut_ends = import("beans_front_cut_ends.stl", unit: "mm")
+  // Seams dark
+  seams_dark = import("beans_front_seams_dark.stl", unit: "mm")
+  // Pods 5
+  pods_5 = import("beans_front_pods_5.stl", unit: "mm")
+  // Seams light
+  seams_light = import("beans_front_seams_light.stl", unit: "mm")
+  // Pods 4
+  pods_4 = import("beans_front_pods_4.stl", unit: "mm")
+  // Pods 1
+  pods_1 = import("beans_front_pods_1.stl", unit: "mm")
+  // Gaps
+  gaps = import("beans_front_gaps.stl", unit: "mm")
+  // Pods 2
+  pods_2 = import("beans_front_pods_2.stl", unit: "mm")
+  // Pods 3
+  pods_3 = import("beans_front_pods_3.stl", unit: "mm")
+  color deep_layer "#0f150a"
+  color brown_ends "#7a5a34"
+  color cut_ends "#b9a67c"
+  color seams_dark "#4c6428"
+  color pods_5 "#55732b"
+  color seams_light "#64792d"
+  color pods_4 "#627f30"
+  color pods_1 "#8d9e47"
+  color gaps "#0f150a"
+  color pods_2 "#7e953c"
+  frame origin = place(origin: [0.000, 0.000, 0.000], z: [0.0000, 0.0000, 1.0000], x: [1.0000, 0.0000, 0.0000])
+}

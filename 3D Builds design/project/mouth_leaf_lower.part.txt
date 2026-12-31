@@ -1,0 +1,24 @@
+partdown 2
+part "Mouth leaf, lower part (moves with the jaw)" {
+  material "Red cabbage leaf, satin" (density: 0.00095 g/mm3)
+  color "#26191f"
+  // Leaf dusk
+  leaf_dusk = import("mouth_leaf_lower_leaf_dusk.stl", unit: "mm")
+  // Leaf deep
+  leaf_deep = import("mouth_leaf_lower_leaf_deep.stl", unit: "mm")
+  // Leaf plum
+  leaf_plum = import("mouth_leaf_lower_leaf_plum.stl", unit: "mm")
+  // Leaf body
+  leaf_body = import("mouth_leaf_lower_leaf_body.stl", unit: "mm")
+  // Leaf shade
+  leaf_shade = import("mouth_leaf_lower_leaf_shade.stl", unit: "mm")
+  // Leaf dark
+  leaf_dark = import("mouth_leaf_lower_leaf_dark.stl", unit: "mm")
+  color leaf_dusk "#32262e"
+  color leaf_deep "#1b090f"
+  color leaf_plum "#2c1f26"
+  color leaf_shade "#211419"
+  color leaf_dark "#1e0f14"
+  frame slide = place(origin: [0.000, -86.000, 80.415], z: [0.0000, 0.0000, -1.0000], x: [1.0000, 0.0000, 0.0000])
+  frame origin = place(origin: [0.000, 0.000, 0.000], z: [0.0000, 0.0000, 1.0000], x: [1.0000, 0.0000, 0.0000])
+}

@@ -1,0 +1,23 @@
+partdown 2
+part "Real back: beans over the crown, under the hat" {
+  material "Green bean, matte" (density: 0.00095 g/mm3)
+  color "#6f8935"
+  // Cut ends
+  cut_ends = import("real_back_beans_cut_ends.stl", unit: "mm")
+  // Seams light
+  seams_light = import("real_back_beans_seams_light.stl", unit: "mm")
+  // Pods 1
+  pods_1 = import("real_back_beans_pods_1.stl", unit: "mm")
+  // Gaps
+  gaps = import("real_back_beans_gaps.stl", unit: "mm")
+  // Pods 3
+  pods_3 = import("real_back_beans_pods_3.stl", unit: "mm")
+  // Pods 2
+  pods_2 = import("real_back_beans_pods_2.stl", unit: "mm")
+  color cut_ends "#b9a67c"
+  color seams_light "#64792d"
+  color pods_1 "#8d9e47"
+  color gaps "#0f150a"
+  color pods_2 "#7e953c"
+  frame origin = place(origin: [0.000, 0.000, 0.000], z: [0.0000, 0.0000, 1.0000], x: [1.0000, 0.0000, 0.0000])
+}

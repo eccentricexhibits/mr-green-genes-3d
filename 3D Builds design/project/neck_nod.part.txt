@@ -1,0 +1,12 @@
+partdown 2
+part "Neck joint: nod" {
+  // A small link hidden inside, so each direction of movement has its own control.
+  material "Steel" (density: 0.00785 g/mm3)
+  color "#8a8f98"
+  sketch disc on xy(-0.7) { outline = circle(d: 4) }
+  link = extrude(disc, 1.4)
+  frame turn = place(origin: [0, 0, 0], z: [0, 0, 1], x: [1, 0, 0])
+  frame nod = place(origin: [0, 0, 0], z: [1, 0, 0], x: [0, 1, 0])
+  frame up = place(origin: [0, 0, 0], z: [-1, 0, 0], x: [0, 1, 0])
+  frame tilt = place(origin: [0, 0, 0], z: [0, -1, 0], x: [1, 0, 0])
+}

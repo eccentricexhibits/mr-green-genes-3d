@@ -1,0 +1,15 @@
+partdown 2
+part "Olive eye (viewer's right)" {
+  material "Olive, glazed skin" (density: 0.00103 g/mm3)
+  color "#836f14"
+  // Tear
+  tear = import("eye_right_tear.stl", unit: "mm")
+  // Specks
+  specks = import("eye_right_specks.stl", unit: "mm")
+  // Olive
+  olive = import("eye_right_olive.stl", unit: "mm")
+  color tear "#3a2a0a"
+  color specks "#a8321a"
+  frame look_up = place(origin: [7.744, -84.976, 136.019], z: [-1.0000, 0.0000, 0.0000], x: [0.0000, 1.0000, 0.0000])
+  frame origin = place(origin: [0.000, 0.000, 0.000], z: [0.0000, 0.0000, 1.0000], x: [1.0000, 0.0000, 0.0000])
+}

@@ -1,0 +1,74 @@
+partdown 2
+assembly "Mr. Green Genes" {
+  // 0 shows the back as he really is; 1 shows him finished with beans all round.
+  param back: count = 1 in 0..1 "Back: 0 = real, 1 = finished"
+
+  // The whole head turns all the way round, nods forward and back, and tilts to each side.
+  use neck_turn = part("neck_turn.part")
+  use neck_nod = part("neck_nod.part")
+  use watermelon = part("melon.part")
+  frame neck_place = place(origin: [2.000, -3.000, 77.615], z: [0, 0, 1], x: [1, 0, 0])
+  joint head_turn = revolute(neck_place, neck_turn.turn, limit: -180..180 deg, at: 0 deg, same_way: true)
+  joint head_nod = revolute(neck_turn.nod, neck_nod.nod, limit: -15..15 deg, at: 0 deg, same_way: true)
+  joint head_tilt = revolute(neck_nod.tilt, watermelon.neck, limit: -15..15 deg, at: 0 deg, same_way: true)
+
+  // Everything that is stuck to the melon and does not move by itself.
+  use beans = part("beans_front.part")
+  joint beans_stuck = fixed(watermelon.origin, beans.origin, same_way: true)
+  use upper_lip = part("upper_lip.part")
+  joint lip_stuck = fixed(watermelon.origin, upper_lip.origin, same_way: true)
+  use upper_teeth = part("upper_teeth.part")
+  joint upper_teeth_stuck = fixed(watermelon.origin, upper_teeth.origin, same_way: true)
+  use mouth_leaf = part("mouth_leaf.part")
+  joint mouth_leaf_stuck = fixed(watermelon.origin, mouth_leaf.origin, same_way: true)
+
+  // Each olive looks sideways and up or down about its own centre. Left and right are the viewer's.
+  use left_eye_joint = part("eye_joint.part")
+  use left_eye = part("eye_left.part")
+  joint left_eye_side = revolute(watermelon.left_socket, left_eye_joint.turn, limit: -25..25 deg, at: 0 deg, same_way: true)
+  joint left_eye_up = revolute(left_eye_joint.up, left_eye.look_up, limit: -20..20 deg, at: 0 deg, same_way: true)
+  use left_pimento = part("pimento_left.part")
+  joint left_pimento_in_olive = fixed(left_eye.look_up, left_pimento.look_up, same_way: true)
+  use right_eye_joint = part("eye_joint.part")
+  use right_eye = part("eye_right.part")
+  joint right_eye_side = revolute(watermelon.right_socket, right_eye_joint.turn, limit: -25..25 deg, at: 0 deg, same_way: true)
+  joint right_eye_up = revolute(right_eye_joint.up, right_eye.look_up, limit: -20..20 deg, at: 0 deg, same_way: true)
+  use right_pimento = part("pimento_right.part")
+  joint right_pimento_in_olive = fixed(right_eye.look_up, right_pimento.look_up, same_way: true)
+
+  // Each brow swings about its inner end; its x value raises it.
+  use left_brow = part("brow_left.part")
+  joint left_brow_angle = pin_slot(watermelon.left_brow_pin, left_brow.pin, limit: -20..20 deg, at: 0 deg, limit_x: 0..3, at_x: 0, same_way: true)
+  use right_brow = part("brow_right.part")
+  joint right_brow_angle = pin_slot(watermelon.right_brow_pin, right_brow.pin, limit: -20..20 deg, at: 0 deg, limit_x: 0..3, at_x: 0, same_way: true)
+
+  // The lower teeth drop as one row; the purple leaf behind them comes down too.
+  use lower_teeth = part("lower_teeth.part")
+  joint jaw_open = prismatic(watermelon.jaw_rail, lower_teeth.slide, limit: 0..14, at: 0, same_way: true)
+  use lower_mouth_leaf = part("mouth_leaf_lower.part")
+  joint leaf_on_jaw = fixed(lower_teeth.slide, lower_mouth_leaf.slide, same_way: true)
+
+  // The hat tilts to either side; its x value lifts it off.
+  use crown = part("hat_crown.part")
+  joint hat_tilt = pin_slot(watermelon.hat_seat, crown.seat, limit: -10..10 deg, at: 0 deg, limit_x: 0..25, at_x: 0, same_way: true)
+  use brim = part("hat_brim.part")
+  joint brim_on_crown = fixed(crown.seat, brim.seat, same_way: true)
+  use hat_inside = part("hat_inside.part")
+  joint inside_on_crown = fixed(crown.seat, hat_inside.seat, same_way: true)
+
+  // The real back: bare melon, the cabbage's hanging leaf and the tape. Up under the hat the beans run on to his crown.
+  use real_back_leaf = part("real_back_leaf.part", copies: 1 - back)
+  joint real_leaf_on_hat = fixed(crown.seat, real_back_leaf.seat, same_way: true)
+  use real_back_beans = part("real_back_beans.part", copies: 1 - back)
+  joint real_beans_stuck = fixed(watermelon.origin, real_back_beans.origin, same_way: true)
+  use real_back_tape_hat = part("real_back_tape_hat.part", copies: 1 - back)
+  joint tape_on_hat = fixed(crown.seat, real_back_tape_hat.seat, same_way: true)
+  use real_back_tape = part("real_back_tape.part", copies: 1 - back)
+  joint tape_on_melon = fixed(watermelon.origin, real_back_tape.origin, same_way: true)
+
+  // The finished back: beans that match the front, and a brim leaf that lies over them.
+  use finished_beans = part("finished_beans.part", copies: back)
+  joint finished_beans_stuck = fixed(watermelon.origin, finished_beans.origin, same_way: true)
+  use finished_back_leaf = part("finished_back_leaf.part", copies: back)
+  joint finished_leaf_on_hat = fixed(crown.seat, finished_back_leaf.seat, same_way: true)
+}

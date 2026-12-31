@@ -1,0 +1,12 @@
+partdown 2
+part "Pimento and dark lining of the hole (viewer's left)" {
+  material "Pimento, matte" (density: 0.00103 g/mm3)
+  color "#8f1d12"
+  // Hole lining
+  hole_lining = import("pimento_left_hole_lining.stl", unit: "mm")
+  // Pimento
+  pimento = import("pimento_left_pimento.stl", unit: "mm")
+  color hole_lining "#372b0b"
+  frame look_up = place(origin: [-22.911, -79.239, 134.334], z: [-1.0000, 0.0000, 0.0000], x: [0.0000, 1.0000, 0.0000])
+  frame origin = place(origin: [0.000, 0.000, 0.000], z: [0.0000, 0.0000, 1.0000], x: [1.0000, 0.0000, 0.0000])
+}

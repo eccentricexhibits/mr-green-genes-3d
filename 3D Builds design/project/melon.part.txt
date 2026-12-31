@@ -1,0 +1,21 @@
+partdown 2
+part "Watermelon body" {
+  material "Watermelon rind, glazed" (density: 0.00096 g/mm3)
+  color "#15401d"
+  // Pale flecks
+  pale_flecks = import("melon_pale_flecks.stl", unit: "mm")
+  // Rind
+  rind = import("melon_rind.stl", unit: "mm")
+  // Stripes
+  stripes = import("melon_stripes.stl", unit: "mm")
+  color pale_flecks "#7db43c"
+  color stripes "#2f7828"
+  frame neck = place(origin: [2.000, -3.000, 77.615], z: [0.0000, -1.0000, 0.0000], x: [1.0000, 0.0000, 0.0000])
+  frame left_socket = place(origin: [-22.911, -79.239, 134.334], z: [0.0000, 0.0000, 1.0000], x: [1.0000, 0.0000, 0.0000])
+  frame left_brow_pin = place(origin: [-9.267, -66.996, 139.067], z: [-0.2962, -0.8138, 0.5000], x: [0.1710, 0.4698, 0.8660])
+  frame right_socket = place(origin: [7.744, -84.976, 136.019], z: [0.0000, 0.0000, 1.0000], x: [1.0000, 0.0000, 0.0000])
+  frame right_brow_pin = place(origin: [-4.136, -74.166, 142.167], z: [0.0000, -0.9781, 0.2079], x: [0.0000, 0.2079, 0.9781])
+  frame jaw_rail = place(origin: [0.000, -86.000, 80.415], z: [0.0000, 0.0000, -1.0000], x: [1.0000, 0.0000, 0.0000])
+  frame hat_seat = place(origin: [0.000, 0.000, 116.415], z: [0.0000, -0.8290, 0.5592], x: [0.0000, 0.5592, 0.8290])
+  frame origin = place(origin: [0.000, 0.000, 0.000], z: [0.0000, 0.0000, 1.0000], x: [1.0000, 0.0000, 0.0000])
+}

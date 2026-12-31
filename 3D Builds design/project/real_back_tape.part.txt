@@ -1,0 +1,8 @@
+partdown 2
+part "Real back: tape on the melon" {
+  material "Frosted tape" (density: 0.00092 g/mm3)
+  color "#8fac9f"
+  // Strips
+  strips = import("real_back_tape_strips.stl", unit: "mm")
+  frame origin = place(origin: [0.000, 0.000, 0.000], z: [0.0000, 0.0000, 1.0000], x: [1.0000, 0.0000, 0.0000])
+}

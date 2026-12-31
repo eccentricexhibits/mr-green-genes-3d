@@ -1,0 +1,18 @@
+partdown 2
+part "Eyebrow bean (viewer's left)" {
+  material "Green bean, matte" (density: 0.00095 g/mm3)
+  color "#92a24c"
+  // Stem scar
+  stem_scar = import("brow_left_stem_scar.stl", unit: "mm")
+  // Bruises
+  bruises = import("brow_left_bruises.stl", unit: "mm")
+  // Seam
+  seam = import("brow_left_seam.stl", unit: "mm")
+  // Pod
+  pod = import("brow_left_pod.stl", unit: "mm")
+  color stem_scar "#b9ad7a"
+  color bruises "#5f7f36"
+  color seam "#5d702c"
+  frame pin = place(origin: [-9.267, -66.996, 139.067], z: [-0.2962, -0.8138, 0.5000], x: [0.1710, 0.4698, 0.8660])
+  frame origin = place(origin: [0.000, 0.000, 0.000], z: [0.0000, 0.0000, 1.0000], x: [1.0000, 0.0000, 0.0000])
+}

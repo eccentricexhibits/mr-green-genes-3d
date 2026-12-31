@@ -1,0 +1,18 @@
+partdown 2
+part "Eyebrow bean (viewer's right)" {
+  material "Green bean, matte" (density: 0.00095 g/mm3)
+  color "#92a24c"
+  // Fleck
+  fleck = import("brow_right_fleck.stl", unit: "mm")
+  // Seam
+  seam = import("brow_right_seam.stl", unit: "mm")
+  // Stem thread
+  stem_thread = import("brow_right_stem_thread.stl", unit: "mm")
+  // Pod
+  pod = import("brow_right_pod.stl", unit: "mm")
+  color fleck "#b98c3c"
+  color seam "#5d702c"
+  color stem_thread "#86963f"
+  frame pin = place(origin: [-4.136, -74.166, 142.167], z: [0.0000, -0.9781, 0.2079], x: [0.0000, 0.2079, 0.9781])
+  frame origin = place(origin: [0.000, 0.000, 0.000], z: [0.0000, 0.0000, 1.0000], x: [1.0000, 0.0000, 0.0000])
+}

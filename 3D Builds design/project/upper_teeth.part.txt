@@ -1,0 +1,13 @@
+partdown 2
+part "Upper teeth (baby corn)" {
+  material "Baby corn, satin" (density: 0.0009 g/mm3)
+  color "#d6ab3c"
+  // Rounded tip
+  rounded_tip = import("upper_teeth_rounded_tip.stl", unit: "mm")
+  // Cut ends
+  cut_ends = import("upper_teeth_cut_ends.stl", unit: "mm")
+  // Kernels
+  kernels = import("upper_teeth_kernels.stl", unit: "mm")
+  color cut_ends "#e8cb7c"
+  frame origin = place(origin: [0.000, 0.000, 0.000], z: [0.0000, 0.0000, 1.0000], x: [1.0000, 0.0000, 0.0000])
+}

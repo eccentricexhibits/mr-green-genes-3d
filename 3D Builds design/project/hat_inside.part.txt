@@ -1,0 +1,9 @@
+partdown 2
+part "Hat: dark inside, seen through the tears" {
+  material "Red cabbage leaf, matte" (density: 0.00095 g/mm3)
+  color "#0f0509"
+  // Inside
+  inside = import("hat_inside_inside.stl", unit: "mm")
+  frame seat = place(origin: [0.000, 0.000, 116.415], z: [0.0000, -0.8290, 0.5592], x: [0.0000, 0.5592, 0.8290])
+  frame origin = place(origin: [0.000, 0.000, 0.000], z: [0.0000, 0.0000, 1.0000], x: [1.0000, 0.0000, 0.0000])
+}

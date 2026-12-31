@@ -12,6 +12,10 @@ The finished CGI model is in the [`Blender`](Blender) folder. It is textured, ri
 - fourteen actions, such as snarl, shout, hat tip and sneeze, each with its own video
 - the original still life rebuilt as a 3D scene, with a 14-second film, in two versions
 
+## 3D Builds design
+
+The [`3D Builds design`](<3D Builds design>) folder holds a separate, poseable version of him made in 3D Builds. His head, eyes, eyebrows, jaw and hat move, and his back can be switched between the real one and a finished one.
+
 ## Materials
 
 This repository holds the materials used to make a CGI model of him.

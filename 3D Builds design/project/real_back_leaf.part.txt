@@ -1,0 +1,33 @@
+partdown 2
+part "Real back: hanging leaf" {
+  material "Red cabbage leaf, satin" (density: 0.00095 g/mm3)
+  color "#360e20"
+  // Sheen
+  sheen = import("real_back_leaf_sheen.stl", unit: "mm")
+  // Wine brightest
+  wine_brightest = import("real_back_leaf_wine_brightest.stl", unit: "mm")
+  // Bloom
+  bloom = import("real_back_leaf_bloom.stl", unit: "mm")
+  // Dusk deep
+  dusk_deep = import("real_back_leaf_dusk_deep.stl", unit: "mm")
+  // Inner leaf shade
+  inner_leaf_shade = import("real_back_leaf_inner_leaf_shade.stl", unit: "mm")
+  // Leaf real
+  leaf_real = import("real_back_leaf_leaf_real.stl", unit: "mm")
+  // Wine
+  wine = import("real_back_leaf_wine.stl", unit: "mm")
+  // Dusk
+  dusk = import("real_back_leaf_dusk.stl", unit: "mm")
+  // Plum
+  plum = import("real_back_leaf_plum.stl", unit: "mm")
+  color sheen "#564957"
+  color wine_brightest "#560e29"
+  color bloom "#39252e"
+  color dusk_deep "#2d131f"
+  color inner_leaf_shade "#4a0e25"
+  color leaf_real "#4e192d"
+  color wine "#3f0e23"
+  color dusk "#300f1e"
+  frame seat = place(origin: [0.000, 0.000, 116.415], z: [0.0000, -0.8290, 0.5592], x: [0.0000, 0.5592, 0.8290])
+  frame origin = place(origin: [0.000, 0.000, 0.000], z: [0.0000, 0.0000, 1.0000], x: [1.0000, 0.0000, 0.0000])
+}

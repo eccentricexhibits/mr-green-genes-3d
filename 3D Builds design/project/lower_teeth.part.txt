@@ -1,0 +1,12 @@
+partdown 2
+part "Lower teeth (baby corn, moving jaw)" {
+  material "Baby corn, satin" (density: 0.0009 g/mm3)
+  color "#d6ab3c"
+  // Cut ends
+  cut_ends = import("lower_teeth_cut_ends.stl", unit: "mm")
+  // Kernels
+  kernels = import("lower_teeth_kernels.stl", unit: "mm")
+  color cut_ends "#e8cb7c"
+  frame slide = place(origin: [0.000, -86.000, 80.415], z: [0.0000, 0.0000, -1.0000], x: [1.0000, 0.0000, 0.0000])
+  frame origin = place(origin: [0.000, 0.000, 0.000], z: [0.0000, 0.0000, 1.0000], x: [1.0000, 0.0000, 0.0000])
+}
